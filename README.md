@@ -25,3 +25,53 @@ ping google.com
 
 Check Network Card:
 lspci
+
+If you want to download and install **XAMPP** from the command line, the commands depend on your operating system.
+
+### Linux (Ubuntu/Debian)
+
+1. Download the latest installer from the official XAMPP site:
+
+```bash
+wget https://www.apachefriends.org/xampp-files/8.2.12/xampp-linux-x64-8.2.12-0-installer.run
+```
+
+2. Make it executable:
+
+```bash
+chmod +x xampp-linux-x64-8.2.12-0-installer.run
+```
+
+3. Run the installer:
+
+```bash
+sudo ./xampp-linux-x64-8.2.12-0-installer.run
+```
+
+4. Start XAMPP:
+
+```bash
+sudo /opt/lampp/lampp start
+```
+
+### Verify Latest Version
+
+Before downloading, check the current release on:
+
+[Apache Friends XAMPP Downloads](https://www.apachefriends.org/download.html?utm_source=chatgpt.com)
+
+### Windows
+
+You can download via PowerShell:
+
+```powershell
+Invoke-WebRequest -Uri "https://www.apachefriends.org/xampp-files/8.2.12/xampp-windows-x64-8.2.12-0-VS16-installer.exe" -OutFile "xampp-installer.exe"
+```
+
+Then run:
+
+```powershell
+.\xampp-installer.exe
+```
+
+Tell me your operating system (Ubuntu, Debian, Kali, Fedora, Windows, etc.), and I'll give the exact commands for your system.
