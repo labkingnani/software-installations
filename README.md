@@ -74,4 +74,8 @@ Then run:
 .\xampp-installer.exe
 ```
 
-Tell me your operating system (Ubuntu, Debian, Kali, Fedora, Windows, etc.), and I'll give the exact commands for your system.
+<img width="664" height="65" alt="image" src="https://github.com/user-attachments/assets/4fb06982-2293-4508-877c-431417dfc20d" />
+
+https://www.apachefriends.org/download.html
+
+https://www.apachefriends.org/faq_linux.html
