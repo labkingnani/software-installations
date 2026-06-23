@@ -69,71 +69,64 @@ Before downloading, check the current release on:
 
 
 
-If you're on Linux, you can install **Jupyter Notebook** from the terminal using Python's package manager.
 
-### 1. Update packages
 
-For Ubuntu/Debian/Kali:
+### Save commands to a text file
 
 ```bash
+nano jupyter_commands.txt
+```
+
+Paste:
+
+```text
 sudo apt update
-```
-
-### 2. Install Python and pip (if not already installed)
-
-```bash
 sudo apt install python3 python3-pip -y
+pip3 install notebook
+jupyter notebook
 ```
 
-### 3. Install Jupyter Notebook
+Save with **Ctrl+O**, Enter, then **Ctrl+X**.
+
+### Save commands as a shell script
 
 ```bash
+nano install_jupyter.sh
+```
+
+Paste:
+
+```bash
+#!/bin/bash
+sudo apt update
+sudo apt install python3 python3-pip -y
 pip3 install notebook
 ```
 
-If you get a permissions error:
+Make it executable:
 
 ```bash
-pip3 install --user notebook
+chmod +x install_jupyter.sh
 ```
 
-### 4. Start Jupyter Notebook
+Run it later:
 
 ```bash
-jupyter notebook
+./install_jupyter.sh
 ```
 
-### 5. If the `jupyter` command is not found
+### View previously used commands
 
-Add the local bin directory to your PATH:
+Your terminal history is usually saved automatically:
 
 ```bash
-export PATH="$HOME/.local/bin:$PATH"
+history
 ```
 
-Then run:
+Search for Jupyter-related commands:
 
 ```bash
-jupyter notebook
+history | grep jupyter
 ```
 
-### Recommended (isolated installation)
-
-Install with a virtual environment:
-
-```bash
-sudo apt install python3-venv -y
-python3 -m venv jupyter-env
-source jupyter-env/bin/activate
-pip install notebook
-jupyter notebook
-```
-
-To verify the installation:
-
-```bash
-jupyter --version
-```
-
-If you tell me your Linux distribution (Ubuntu, Debian, Kali, Fedora, Arch, etc.), I can provide the exact commands for that system.
-
+If you meant something different by "keep this commands in the terminal," tell me exactly what you want to achieve.
