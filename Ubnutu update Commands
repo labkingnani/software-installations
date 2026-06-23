@@ -1,0 +1,19 @@
+# Ubuntu Update Commands
+
+## Update Package List
+
+```bash
+sudo apt update
+```
+
+## Upgrade Installed Packages
+
+```bash
+sudo apt upgrade -y
+```
+
+## Update and Upgrade Together
+
+```bash
+sudo apt update && sudo apt upgrade -y
+```
