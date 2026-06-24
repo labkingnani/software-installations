@@ -1,5 +1,4 @@
-# software-installations
-# Software Installations
+# software-installations (XAMPP)
 
 ## Google Chrome
 Download:
